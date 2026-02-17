@@ -1,0 +1,68 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family:
+    "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  background-color: #242222;
+  color: #9c5fd9;
+}
+
+header {
+  position: fixed;
+  padding: 20px;
+  top: 0;
+  left: 0;
+  width: 100%;
+  border: #d57ee9 2px dashed;
+  background-color: #242222;
+  z-index: 100;
+}
+
+main {
+  position: relative;
+  margin-top: 80px;
+  padding: 20px;
+  padding-bottom: 80px;
+}
+
+.sidebar {
+  position: fixed;
+  padding: 20px;
+  top: 90px;
+  right: 20px;
+  border: #d57ee9 2px dashed;
+}
+
+.features {
+  position: relative;
+  margin-top: 20vh;
+  padding: 20px;
+  border: #d57ee9 2px dashed;
+  text-align: center;
+}
+
+footer {
+  position: fixed;
+  padding: 20px;
+  bottom: 0;
+  width: 100%;
+  border: #d57ee9 2px dashed;
+  text-align: center;
+}
+
+button {
+  margin-top: 1px;
+  padding: 1px;
+  border: #bd62f2 2px dashed;
+  color: #eab0f0 solid;
+  background-color: #eddef6;
+  cursor: pointer;
+}
